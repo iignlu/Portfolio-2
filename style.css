@@ -36,7 +36,6 @@ html[lang="ar"] {
 }
 
 html[lang="ar"] .label,
-html[lang="ar"] .badge,
 html[lang="ar"] .k,
 html[lang="ar"] .tl-when,
 html[lang="ar"] .field label,
@@ -598,22 +597,6 @@ a.card:hover {
     mask-image: linear-gradient(to bottom, #000 44%, rgba(0, 0, 0, .72) 68%,
             rgba(0, 0, 0, .28) 85%, transparent 99%);
     filter: drop-shadow(0 20px 45px rgba(0, 0, 0, .55));
-}
-
-.badge {
-    display: inline-flex;
-    align-items: center;
-    gap: .5rem;
-    padding: .38rem .8rem;
-    border: 1px solid var(--line);
-    border-radius: 100px;
-    background: var(--card);
-    backdrop-filter: blur(6px);
-    font-family: var(--f-mono);
-    font-size: .68rem;
-    letter-spacing: .05em;
-    color: var(--muted);
-    margin-block-end: 1.7rem;
 }
 
 .dot {
