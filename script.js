@@ -42,7 +42,8 @@
             'work.comp': 'Competition',
             'work.auto': 'Automation',
             'work.internal': 'Internal system',
-            'work.won2': 'Venture X 26 — 1st place',
+            'work.kfig': 'Figma prototype',
+            'work.won2': '1st · Venture X 26',
             'work.p1.name': 'Train Operations App',
             'work.p1.desc': 'Full-stack app for tracking train trips, wagons and cargo — data entry workflows plus KPI dashboards. Built during my co-op at SAR.',
             'work.p2.name': 'Harf',
@@ -127,7 +128,8 @@
             'work.comp': 'مسابقة',
             'work.auto': 'أتمتة',
             'work.internal': 'نظام داخلي',
-            'work.won2': 'المركز الأول — Venture X 26',
+            'work.kfig': 'نموذج أولي على Figma',
+            'work.won2': 'الأول · Venture X 26',
             'work.p1.name': 'تطبيق عمليات القطارات',
             'work.p1.desc': 'تطبيق متكامل لتتبّع رحلات القطارات والعربات والشحنات — إجراءات إدخال بيانات ولوحات مؤشرات أداء. بُني خلال تدريبي في سار.',
             'work.p2.name': 'حَرف',
@@ -254,6 +256,23 @@
         }, 4200);
     }
 
+    /* ---------------- project cards ----------------
+       Each card opens in place. The closed panel is made inert so its link is
+       neither focusable nor read out until the card is opened. */
+    function initWorks() {
+        document.querySelectorAll('.work-toggle').forEach(function (btn) {
+            var card = btn.closest('.work');
+            var panel = document.getElementById(btn.getAttribute('aria-controls'));
+            panel.inert = true;
+            btn.addEventListener('click', function () {
+                var open = btn.getAttribute('aria-expanded') !== 'true';
+                btn.setAttribute('aria-expanded', String(open));
+                card.classList.toggle('open', open);
+                panel.inert = !open;
+            });
+        });
+    }
+
     /* ---------------- reveal ----------------
        Geometry-based rather than IntersectionObserver: elements start at
        opacity 0, so a callback that never lands would leave the page blank. */
@@ -347,6 +366,7 @@
     function boot() {
         applyLang(lang);
         initNotes();
+        initWorks();
         initReveal();
         initGlow();
         tickClock();
