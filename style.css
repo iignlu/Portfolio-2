@@ -1243,6 +1243,22 @@ a.card:hover {
     color: var(--a1);
 }
 
+/* marks the wins he captained. Scoped under .award so it outranks the generic
+   `.award span` subtitle styling it would otherwise inherit. */
+.award .award-role {
+    align-self: flex-start;
+    padding: .2rem .55rem;
+    margin-block-end: .1rem;
+    border-radius: 100px;
+    background: rgba(110, 138, 255, .13);
+    border: 1px solid rgba(110, 138, 255, .3);
+    color: var(--a1);
+    font-family: var(--f-mono);
+    font-size: .56rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
 /* ============================================================
    CONTACT
    ============================================================ */
