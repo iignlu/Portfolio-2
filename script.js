@@ -48,9 +48,9 @@
             'work.p2.name': 'Harf',
             'work.p2.desc': 'A routing layer that reads each Arabic request, works out what the customer actually wants, and sends it down the cheapest path that still holds answer quality — 36% less cost at the same score. I led the team from idea to final pitch.',
             'work.p3.name': 'Job Radar',
-            'work.p3.desc': 'A bot that finds graduate software and data roles across Saudi Arabia and pushes each one to Telegram with an apply link. Bilingual filtering, zero dependencies, runs free on GitHub Actions.',
+            'work.p3.desc': 'A bot that finds graduate software and data roles across Saudi Arabia and pushes each one to Telegram with an apply link. A seven-layer bilingual filter, zero dependencies, runs free on GitHub Actions.',
             'work.p4.name': 'Diabetic Retinopathy Detection',
-            'work.p4.desc': 'A machine-learning model that analyses retinal images to flag early signs of diabetic retinopathy. Four-person capstone project, built with Swin Transformer V2.',
+            'work.p4.desc': 'A machine-learning model that analyses retinal images to flag early signs of diabetic retinopathy, reaching 98.44% validation accuracy. Four-person capstone project, built with Swin Transformer V2.',
             'work.p5.name': 'BookFlow',
             'work.p5.desc': 'An appointment booking app — role-based auth, real-time updates, file attachments and an admin dashboard for managing slots. Built to work through a full-stack project end to end.',
             'work.p6.name': 'Portfolio UI Design',
@@ -94,7 +94,19 @@
             'contact.sub': 'Have a role, a project, or just want to say hi?',
 
             'form.name': 'Name', 'form.email': 'Email',
-            'form.message': 'Message', 'form.send': 'Send message'
+            'form.message': 'Message', 'form.send': 'Send message',
+
+            'path.nv1s': 'NVIDIA Deep Learning Institute · Final assessment 100/100',
+
+            'meta.title': 'Abdullah Alshehri — Software Engineer',
+            'a11y.home': 'Abdullah Alshehri — home',
+            'a11y.nav': 'Primary',
+            'a11y.lang': 'Switch language',
+            'a11y.menu': 'Menu',
+            'a11y.email': 'Email',
+            'a11y.portrait': 'Abdullah Alshehri',
+            'a11y.win0': 'The team receiving first place at Venture X 2026',
+            'a11y.win1': 'Receiving first place at Sakanthon 2026'
         },
         ar: {
             'nav.about': 'نبذة', 'nav.work': 'الأعمال',
@@ -110,7 +122,7 @@
             'hero.n2k': 'قيادة', 'hero.n2t': 'قدت الفريق للمركز الأول — Venture X 26',
             'hero.n3k': 'قيادة', 'hero.n3t': 'قدت الفريق للمركز الأول — سكنثون 26',
             'hero.n4k': 'مشروع', 'hero.n4t': 'حَرف — تكلفة أقل بـ 36%',
-            'hero.n5k': 'مشروع', 'hero.n5t': 'رادار الوظائف — تنبيهات وظائف تلقائية',
+            'hero.n5k': 'مشروع', 'hero.n5t': 'رادار الوظائف — يعمل مجانًا على GitHub Actions',
             'hero.n6k': 'خبرة', 'hero.n6t': 'تدريب تعاوني في سار',
 
             'about.label': 'نبذة',
@@ -133,9 +145,9 @@
             'work.p2.name': 'حَرف',
             'work.p2.desc': 'طبقة توجيه تقرأ كل طلب عربي، وتحدّد ما يطلبه العميل فعلًا، وتوجّهه إلى المسار الأوفر مع الحفاظ على جودة الإجابة. تكلفة أقل بـ 36% وبنفس التقييم. قدت الفريق من الفكرة حتى العرض النهائي.',
             'work.p3.name': 'رادار الوظائف',
-            'work.p3.desc': 'بوت يرصد وظائف البرمجة والبيانات المناسبة لحديثي التخرّج في السعودية ويرسل كل وظيفة إلى تلقرام مع رابط التقديم. فلترة ثنائية اللغة، بدون أي اعتماديات، ويعمل مجانًا على GitHub Actions.',
+            'work.p3.desc': 'بوت يرصد وظائف البرمجة والبيانات المناسبة لحديثي التخرّج في السعودية ويرسل كل وظيفة إلى تلقرام مع رابط التقديم. فلترة ثنائية اللغة من سبع طبقات، بدون أي اعتماديات، ويعمل مجانًا على GitHub Actions.',
             'work.p4.name': 'الكشف عن اعتلال الشبكية السكري',
-            'work.p4.desc': 'نموذج تعلّم آلي يحلّل صور الشبكية لرصد العلامات المبكرة لاعتلال الشبكية السكري. مشروع تخرّج جماعي من أربعة أفراد، مبني على Swin Transformer V2.',
+            'work.p4.desc': 'نموذج تعلّم آلي يحلّل صور الشبكية لرصد العلامات المبكرة لاعتلال الشبكية السكري، بدقة تحقق 98.44%. مشروع تخرّج جماعي من أربعة أفراد، مبني على Swin Transformer V2.',
             'work.p5.name': 'BookFlow — حجز المواعيد',
             'work.p5.desc': 'تطبيق لحجز المواعيد — صلاحيات حسب الدور، وتحديثات فورية، وإرفاق ملفات، ولوحة تحكم لإدارة الأوقات المتاحة. بنيته لأمرّ بمشروع متكامل من أوله إلى آخره.',
             'work.p6.name': 'تصميم واجهة البورتفوليو',
@@ -179,7 +191,19 @@
             'contact.sub': 'عندك وظيفة أو مشروع أو ودّك تسلّم؟',
 
             'form.name': 'الاسم', 'form.email': 'البريد الإلكتروني',
-            'form.message': 'الرسالة', 'form.send': 'إرسال الرسالة'
+            'form.message': 'الرسالة', 'form.send': 'إرسال الرسالة',
+
+            'path.nv1s': 'NVIDIA Deep Learning Institute · التقييم النهائي 100/100',
+
+            'meta.title': 'عبدالله الشهري — مهندس برمجيات',
+            'a11y.home': 'عبدالله الشهري — الصفحة الرئيسية',
+            'a11y.nav': 'التنقّل الرئيسي',
+            'a11y.lang': 'تغيير اللغة',
+            'a11y.menu': 'القائمة',
+            'a11y.email': 'البريد الإلكتروني',
+            'a11y.portrait': 'عبدالله الشهري',
+            'a11y.win0': 'الفريق يتسلّم جائزة المركز الأول في Venture X 2026',
+            'a11y.win1': 'تسلّم جائزة المركز الأول في سكنثون 2026'
         }
     };
 
@@ -202,6 +226,15 @@
             var v = d[el.getAttribute('data-i18n-html')];
             if (v != null) el.innerHTML = v;
         });
+        document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
+            var v = d[el.getAttribute('data-i18n-aria')];
+            if (v != null) el.setAttribute('aria-label', v);
+        });
+        document.querySelectorAll('[data-i18n-alt]').forEach(function (el) {
+            var v = d[el.getAttribute('data-i18n-alt')];
+            if (v != null) el.setAttribute('alt', v);
+        });
+        if (d['meta.title']) document.title = d['meta.title'];
 
         var lbl = document.getElementById('langLabel');
         if (lbl) lbl.textContent = lang === 'en' ? 'عربي' : 'English';
