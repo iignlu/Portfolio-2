@@ -6,7 +6,7 @@ Vanilla HTML, CSS and JavaScript — no framework, no build step, no dependencie
 ## Approach
 
 Deep dark surface, gradient-lit cards, generous spacing, restrained motion.
-About 26 KB over the wire, so it paints immediately on a phone connection.
+HTML, CSS and JS come to about 24 KB gzipped, so it paints immediately on a phone connection.
 
 - **Pointer-lit cards** — each card carries a soft radial highlight and a gradient
   hairline border that track the cursor, drawn with a `mask-composite` ring so the
@@ -14,7 +14,8 @@ About 26 KB over the wire, so it paints immediately on a phone connection.
   hovered card ever does layout work.
 - **Bilingual EN ⇄ AR** with automatic RTL. Layout uses CSS logical properties
   throughout, so the mirror is real rather than a set of overrides.
-- **Motion is one effect**: a short fade-and-rise as sections enter the viewport.
+- **Restrained motion**: a short fade-and-rise as sections enter the viewport, a slow
+  cycle of headline notes in the hero, and project cards that expand on click.
   Reveals are geometry-driven rather than `IntersectionObserver`-driven — elements
   start at `opacity: 0`, so a callback that never lands would leave the page blank.
 - **Accessible**: keyboard-reachable throughout, visible focus rings, labelled form
@@ -26,18 +27,23 @@ About 26 KB over the wire, so it paints immediately on a phone connection.
 ## Tech
 
 - HTML5, CSS3 (logical properties for RTL), vanilla JS
-- Google Fonts: Inter Tight, Instrument Serif, JetBrains Mono, IBM Plex Sans Arabic
+- Google Fonts: Inter Tight, Instrument Serif, JetBrains Mono, IBM Plex Sans Arabic (fallback)
+- Thmanyah Sans and Thmanyah Serif Display for Arabic, via jsDelivr
 - Inline SVG icon sprite — no icon-font dependency
-- Deployed on Netlify, auto-deploying from `main`
+- Deployed on Netlify, auto-deploying from `main`; the contact form uses Netlify Forms
 
 ## Structure
 
 ```
-├── index.html      # markup + SVG icon sprite
-├── style.css       # tokens, layout, components, RTL + motion fallbacks
-├── script.js       # i18n, nav, reveal
-├── CV_Abdullah.pdf
-└── planet-ringed_12334918.png
+├── index.html                  # markup + SVG icon sprite
+├── style.css                   # tokens, layout, components, RTL + motion fallbacks
+├── script.js                   # i18n, nav, reveal, hero notes, project cards
+├── Abdullah_Alshehri_CV.pdf    # the Resume button
+├── og-image.jpg                # link-preview banner (1200×630)
+├── portrait.webp / .png        # hero portrait (PNG is the fallback)
+├── preview-*.webp / .jpg       # project thumbnails (JPG is the fallback)
+├── win-*.webp / .jpg           # award photos
+└── planet-ringed_12334918.png  # favicon
 ```
 
 ## Run locally
