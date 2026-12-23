@@ -88,12 +88,12 @@
     <!-- ============ NAV ============ -->
     <header class="nav" id="nav">
         <div class="nav-inner">
-            <a href="#home" class="brand" aria-label="Abdullah Alshehri — home">
+            <a href="#home" class="brand" aria-label="Abdullah Alshehri — home" data-i18n-aria="a11y.home">
                 <span class="brand-mark"><span></span></span>
                 <span class="brand-name">Abdullah</span>
             </a>
 
-            <nav class="nav-links" aria-label="Primary">
+            <nav class="nav-links" aria-label="Primary" data-i18n-aria="a11y.nav">
                 <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
                 <a href="#path" class="nav-link" data-i18n="nav.path">Experience</a>
                 <a href="#work" class="nav-link" data-i18n="nav.work">Work</a>
@@ -101,13 +101,13 @@
             </nav>
 
             <div class="nav-side">
-                <button class="lang" id="langToggle" aria-label="Switch language">
+                <button class="lang" id="langToggle" aria-label="Switch language" data-i18n-aria="a11y.lang">
                     <svg aria-hidden="true">
                         <use href="#i-globe" />
                     </svg>
                     <span id="langLabel">عربي</span>
                 </button>
-                <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+                <button class="burger" id="burger" aria-label="Menu" data-i18n-aria="a11y.menu" aria-expanded="false">
                     <span></span><span></span>
                 </button>
             </div>
@@ -164,7 +164,7 @@
                             aria-label="Discord"><svg>
                                 <use href="#i-discord" />
                             </svg></a>
-                        <a href="mailto:abd.alshehri.2004@gmail.com" aria-label="Email"><svg>
+                        <a href="mailto:abd.alshehri.2004@gmail.com" aria-label="Email" data-i18n-aria="a11y.email"><svg>
                                 <use href="#i-mail" />
                             </svg></a>
                     </div>
@@ -182,7 +182,7 @@
                 <div class="hero-photo r">
                     <picture>
                         <source srcset="portrait.webp" type="image/webp">
-                        <img src="portrait.png" alt="Abdullah Alshehri" width="479" height="492" decoding="async">
+                        <img src="portrait.png" alt="Abdullah Alshehri" data-i18n-alt="a11y.portrait" width="479" height="492" decoding="async">
                     </picture>
                 </div>
             </div>
@@ -200,11 +200,8 @@
                 <div class="bento">
                     <article class="card card-wide r" data-glow>
                         <div class="card-body">
-                            <p data-i18n="about.p1">Most of my work sits where the frontend meets real operational
-                                data — forms people fill in every day, workflows that have to be right, and dashboards
-                                someone actually makes decisions from.</p>
-                            <p data-i18n="about.p2">React and Laravel are my daily tools; Python and SQL are where I go
-                                when the problem is data.</p>
+                            <p data-i18n="about.p1">I like working on the whole problem rather than one layer of it — the app people use every day, the workflows that have to be right behind it, and the model or pipeline that makes it worth using at all.</p>
+                            <p data-i18n="about.p2">React and Laravel for product work; Python when the problem is data or a model — a Swin Transformer V2 that grades retinal scans, and an Arabic layer that routes each request to the cheapest model still able to answer it well.</p>
                             <p data-i18n="about.p3">I've led teams to first place twice — at Venture X 2026, and at
                                 Sakanthon 2026 against 350+ teams — setting the technical direction and coordinating
                                 the work from idea to final pitch.</p>
@@ -300,7 +297,7 @@
                         <div class="award-shot">
                             <picture>
                                 <source srcset="win-venturex.webp" type="image/webp">
-                                <img src="win-venturex.jpg" alt="The team receiving first place at Venture X 2026" width="756" height="504" loading="lazy"
+                                <img src="win-venturex.jpg" alt="The team receiving first place at Venture X 2026" data-i18n-alt="a11y.win0" width="756" height="504" loading="lazy"
                                     decoding="async">
                             </picture>
                         </div>
@@ -317,7 +314,7 @@
                         <div class="award-shot">
                             <picture>
                                 <source srcset="win-sakanthon.webp" type="image/webp">
-                                <img src="win-sakanthon.jpg" alt="Receiving first place at Sakanthon 2026" width="756" height="504" loading="lazy"
+                                <img src="win-sakanthon.jpg" alt="Receiving first place at Sakanthon 2026" data-i18n-alt="a11y.win1" width="756" height="504" loading="lazy"
                                     decoding="async">
                             </picture>
                         </div>
@@ -341,19 +338,37 @@
                     </div>
                     <div class="card award r" data-glow>
                         <div class="card-body">
-                            <b>Foundations: Data, Data, Everywhere</b>
+                            <b><bdi>Fundamentals of Accelerated Computing with CUDA C++</bdi></b>
+                            <span data-i18n="path.nv1s">NVIDIA Deep Learning Institute · Final assessment 100/100</span>
+                        </div>
+                    </div>
+                    <div class="card award r" data-glow>
+                        <div class="card-body">
+                            <b><bdi>Fundamentals of Accelerated Computing with CUDA Python</bdi></b>
+                            <span>NVIDIA Deep Learning Institute</span>
+                        </div>
+                    </div>
+                    <div class="card award r" data-glow>
+                        <div class="card-body">
+                            <b><bdi>The Art of Compressing LLMs: Pruning, Distillation, and Quantization Demystified</bdi></b>
+                            <span>NVIDIA Deep Learning Institute</span>
+                        </div>
+                    </div>
+                    <div class="card award r" data-glow>
+                        <div class="card-body">
+                            <b><bdi>Foundations: Data, Data, Everywhere</bdi></b>
                             <span>Google</span>
                         </div>
                     </div>
                     <div class="card award r" data-glow>
                         <div class="card-body">
-                            <b>Python for Data Analysis: Pandas &amp; NumPy</b>
+                            <b><bdi>Python for Data Analysis: Pandas &amp; NumPy</bdi></b>
                             <span>Coursera</span>
                         </div>
                     </div>
                     <div class="card award r" data-glow>
                         <div class="card-body">
-                            <b>SQL for BigQuery &amp; Cloud SQL</b>
+                            <b><bdi>SQL for BigQuery &amp; Cloud SQL</bdi></b>
                             <span>Google Cloud</span>
                         </div>
                     </div>
@@ -445,7 +460,7 @@
                         </h3>
                         <div class="work-more" id="w-03">
                             <div class="work-body">
-                                <p data-i18n="work.p3.desc">A bot that finds graduate software and data roles across Saudi Arabia and pushes each one to Telegram with an apply link. Bilingual filtering, zero dependencies, runs free on GitHub Actions.</p>
+                                <p data-i18n="work.p3.desc">A bot that finds graduate software and data roles across Saudi Arabia and pushes each one to Telegram with an apply link. A seven-layer bilingual filter, zero dependencies, runs free on GitHub Actions.</p>
                                 <span class="chips"><span>Python</span><span data-i18n="work.auto">Automation</span></span>
                                 <a class="work-link" href="https://github.com/iignlu/job-radar" target="_blank" rel="noopener">github.com/iignlu/job-radar<svg>
                                         <use href="#i-arrow" />
@@ -475,7 +490,7 @@
                         </h3>
                         <div class="work-more" id="w-04">
                             <div class="work-body">
-                                <p data-i18n="work.p4.desc">A machine-learning model that analyses retinal images to flag early signs of diabetic retinopathy. My capstone project.</p>
+                                <p data-i18n="work.p4.desc">A machine-learning model that analyses retinal images to flag early signs of diabetic retinopathy. Four-person capstone project, built with Swin Transformer V2.</p>
                                 <span class="chips"><span>Python</span><span>PyTorch</span><span>Flask</span></span>
                                 <a class="work-link" href="https://github.com/iignlu/Graduation-Project" target="_blank" rel="noopener">github.com/iignlu/Graduation-Project<svg>
                                         <use href="#i-arrow" />
